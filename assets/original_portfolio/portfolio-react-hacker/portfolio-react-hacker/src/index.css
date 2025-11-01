@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background-color: #000;
+  color: #00ffcc;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #00ffcc;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #00ffcc;
+  text-decoration: none;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav a:hover, nav a.active {
+  color: #00bfff;
+  text-shadow: 0 0 10px #00bfff;
+}
+
+.glow {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc, 0 0 20px #00bfff;
+}
+
+.card {
+  background: rgba(20, 20, 20, 0.8);
+  border: 1px solid #00ffcc;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #00bfff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px #00ffcc;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #00ffcc;
+  padding-top: 10px;
+  color: #00bfff;
+}
